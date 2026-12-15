@@ -1,0 +1,6 @@
+# Fichiers que Git doit ignorer (ils ne font pas partie de votre travail)
+paquets/
+__pycache__/
+.ipynb_checkpoints/
+*.bat
+*.command
